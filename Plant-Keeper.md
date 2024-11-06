@@ -40,11 +40,13 @@ Programmation d'une ESP32 avec les fonctionnalités suivantes :
 - contrôle de LED
 - contrôle d'une petite pompe électrique
 - calibrage du capteur et lecture de la luminosité
-- affichage d'informations sur un petit écran intégré au microcontroleur
+- affichage des mesures sur un petit écran intégré au microcontrôleur
+
+Bonus : pour les plus aventureux d'entre vous, vous aurez la possibilité programmer un envoie des données de votre plante à votre téléphone !
 
 # 🎯 Difficulté :
 
 | Menuiserie | Modelisation / Impresssion 3D | Electronique  | Programmation | 
 | :---: | :---: | :---: | :---: |
-| ⭐⭐ | ⭐ | ⭐ | ⭐⭐ |
+| ⭐⭐ | ⭐ | ⭐⭐⭐ | ⭐⭐⭐ |
 |  
