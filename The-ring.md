@@ -22,6 +22,8 @@ Réalisation de la boite complète :
 ## 📐 Modélisation / impression 3D  :
 
 Réalisation de boitier à fixer dans la base de la lampe tenir l'électronique
+- Modélisation sous Fusion 360
+- Impression 3D au lab (Technologie FDM = dépot de fil)
 
 ## 🔋 Électronique :
 
