@@ -1,1 +1,50 @@
-Hello ! 
+# 🔭 Présentation :
+
+Vous n'avez pas la main verte ? Vous avez peur d'inviter cette pote qui vous avait offert cette petite plante dans son joli pot rond parce que vous avez honte qu'elle voit son précieux cadeau au fond du pot, aussi sec que vos pâtes qui ont accrochées au fond de la casserole, noircies par votre oubli ?
+
+Voilà de quoi vous aider dans votre jardinage de noob ! 
+
+On vous propose de réaliser un petit projet qui permettra de gérer automatiquement l'arrosage de vos plante en fonction d'un seuil d'humidité mesuré directement dans le pot de la plante. Une petite lampe gèrera aussi l'ensoleillement de votre précieuse compagne chlorophyllisée !
+
+Voilà un petit aperçu de votre compagnon : 
+
+<p align="center">
+     <img src="https://github.com/IDIoTsLab/WEDI_Objets_connectes/blob/main/Ressources/safe_box.png" width="40%" align="center">
+</p>
+
+Dimensions (L x l x h) : ~20 x 15 x 15 cm
+
+# 🔑 Compétences mises en œuvre :
+
+## 🪵 Menuiserie :
+
+Réalisation de la boite complète : 
+- découpe
+- assemblage
+- couvercle sur charnières
+
+## 📐 Modélisation / impression 3D  :
+
+Réalisation de capot et boitiers pour protéger l'électronique (écran affichant des informations à l'extérieur de la boite, électronique à l'intérieure, etc.)
+
+## 🔋 Électronique :
+
+Réalisation de toute l'électronique du système (soudure de câble, boutons, résistances, capteurs d'humidité...)
+
+Vous réaliserez également des petits montages pour contrôler en puissance des actionneurs (LED, Pompe...)
+
+## 💻 Programmation :
+
+Programmation d'une ESP32 avec les fonctionnalités suivantes : 
+- utilisation de librairie existantes pour mesurer l'humidité du sol
+- contrôle de LED
+- contrôle d'une petite pompe électrique
+- calibrage du capteur et lecture de la luminosité
+- affichage d'informations sur un petit écran intégré au microcontroleur
+
+# 🎯 Difficulté :
+
+| Menuiserie | Modelisation / Impresssion 3D | Electronique  | Programmation | 
+| :---: | :---: | :---: | :---: |
+| ⭐⭐ | ⭐ | ⭐ | ⭐⭐ |
+|  
