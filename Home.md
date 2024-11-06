@@ -12,3 +12,5 @@ Tout un programme me direz vous ! Mais ne vous en faites pas, on a tout prépar�
 Dans un premier temps, passons à une petite présentation des projets ! 
 
 C'est partiiiiiiiiiiiiii ! 
+
+Vous pouvez retrouver les présentations de chaque projet directement dans le menu à droite =)
