@@ -1,4 +1,4 @@
-# [WEDI Objets connectés] - 
+# [WEDI Objets connectés] - Home
 
 ## Bienvenue au Wiki du WEDI Objets connectés !🥳
 
