@@ -1,4 +1,6 @@
-# Bienvenue au Wiki du WEDI Objets connectés !🥳
+# [WEDI Objets connectés] - 
+
+## Bienvenue au Wiki du WEDI Objets connectés !🥳
 
 L'objectif de ce WEDI étalé sur 4 week-end est de réalisé un petit projet tout en montant en compétence dans plusieurs domaines autour d'ateliers : 
 - Menuiserie
