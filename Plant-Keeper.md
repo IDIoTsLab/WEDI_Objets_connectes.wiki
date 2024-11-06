@@ -9,7 +9,7 @@ On vous propose de réaliser un petit projet qui permettra de gérer automatique
 Voilà un petit aperçu de votre compagnon : 
 
 <p align="center">
-     <img src="https://github.com/IDIoTsLab/WEDI_Objets_connectes/blob/main/Ressources/safe_box.png" width="40%" align="center">
+     <img src="https://github.com/IDIoTsLab/WEDI_Objets_connectes/blob/main/Ressources/plant_keeper.png" width="40%" align="center">
 </p>
 
 Dimensions (L x l x h) : ~20 x 15 x 15 cm
