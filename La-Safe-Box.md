@@ -1,4 +1,4 @@
-# Présentation
+# Présentation 🔭 :
 
 Petits bijoux, thunasse, capote ou tout autre objet contondant à cacher et protéger ? Ce projet est fait pour vous ! 
 
@@ -10,7 +10,7 @@ Voilà un petit aperçu de la boite :
 
 Dimensions (L x l x h) : ~20 x 15 x 15 cm
 
-# Compétences mises en œuvre : 
+# Compétences mises en œuvre 🔑 :
 
 ## Menuiserie 🪵 :
 
@@ -19,7 +19,7 @@ Réalisation de la boite complète :
 - assemblage
 - couvercle sur charnières
 
-## Modélisation / impression 3D :triangular_ruler: : 
+## Modélisation / impression 3D  📐 :
 
 Réalisation de capot et boitier à fixer dans la boite en bois pour protéger l'électronique
 
