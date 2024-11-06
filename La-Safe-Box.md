@@ -8,6 +8,8 @@ Le code peut être un code caché ou un code à reconnaitre type mastermind, c'e
 
 Voilà un petit aperçu de la boite : 
 
+![](https://github.com/IDIoTsLab/WEDI_Objets_connectes/blob/main/safe_box.png)
+
 Dimensions (L x l x h) : ~20 x 15 x 15 cm
 
 # 🔑 Compétences mises en œuvre :
