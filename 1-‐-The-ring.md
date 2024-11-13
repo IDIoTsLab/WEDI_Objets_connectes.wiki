@@ -10,7 +10,7 @@ Voilà un petit aperçu de la lampe :
      <img src="https://github.com/IDIoTsLab/WEDI_Objets_connectes/blob/main/Ressources/the_ring_light.jpg" width="40%" align="center">
 </p>
 
-# 🔑 Compétences mises en œuvre :
+# 🔑 Compétences mises en œuvre
 
 ## 🪵 Menuiserie
 
