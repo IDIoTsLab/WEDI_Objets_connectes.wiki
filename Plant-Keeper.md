@@ -1,4 +1,4 @@
-# 🔭 Présentation :
+# 🔭 Présentation
 
 Vous n'avez pas la main verte ? Vous avez peur d'inviter cette pote qui vous avait offert cette petite plante dans son joli pot rond parce que vous avez honte qu'elle voit son précieux cadeau au fond du pot, aussi sec que vos pâtes qui ont accrochées au fond de la casserole, noircies par votre oubli ?
 
@@ -14,26 +14,26 @@ Voilà un petit aperçu de votre compagnon :
 
 Dimensions (L x l x h) : ~20 x 15 x 15 cm
 
-# 🔑 Compétences mises en œuvre :
+# 🔑 Compétences mises en œuvre
 
-## 🪵 Menuiserie :
+## 🪵 Menuiserie
 
 Réalisation de la boite complète : 
 - découpe
 - assemblage
 - couvercle sur charnières
 
-## 📐 Modélisation / impression 3D  :
+## 📐 Modélisation / impression 3D
 
 Réalisation de capot et boitiers pour protéger l'électronique (écran affichant des informations à l'extérieur de la boite, électronique à l'intérieure, etc.)
 
-## 🔋 Électronique :
+## 🔋 Électronique
 
 Réalisation de toute l'électronique du système (soudure de câble, boutons, résistances, capteurs d'humidité...)
 
 Vous réaliserez également des petits montages pour contrôler en puissance des actionneurs (LED, Pompe...)
 
-## 💻 Programmation :
+## 💻 Programmation
 
 Programmation d'une ESP32 avec les fonctionnalités suivantes : 
 - utilisation de librairie existantes pour mesurer l'humidité du sol
@@ -44,7 +44,7 @@ Programmation d'une ESP32 avec les fonctionnalités suivantes :
 
 Bonus : pour les plus aventureux d'entre vous, vous aurez la possibilité de programmer l'affichage des données de votre plante sur un site web pour y visualiser sur votre téléphone.
 
-# 🎯 Difficulté :
+# 🎯 Difficulté
 
 | Menuiserie | Modelisation / Impresssion 3D | Electronique  | Programmation | 
 | :---: | :---: | :---: | :---: |
