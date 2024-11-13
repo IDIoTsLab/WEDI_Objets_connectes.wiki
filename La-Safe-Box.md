@@ -2,9 +2,9 @@
 
 Petits bijoux, thunasse, capote ou tout autre objet contondant à cacher et protéger ? Ce projet est fait pour vous ! 
 
-L'idée de ce petit projet est de faire une petite boite mécatronique sécurisée par un code et un loquet électroniques.
+L'idée de ce projet est de faire une petite boite mécatronique sécurisée par un code et un loquet électroniques.
 
-Le code peut être un code caché ou un code à reconnaitre type mastermind, c'est à vous de décider entre le fun et la sécurité 😄 
+Le code peut être secret, ou à reconnaitre type "Mastermind", c'est à vous de décider entre le fun et la sécurité 😄 
 
 Voilà un petit aperçu de la boite : 
 
@@ -41,7 +41,7 @@ Programmation d'un Arduino Nano avec les fonctionnalités suivantes :
 
 # 🎯 Difficulté :
 
-| Menuiserie | Modelisation / Impresssion 3D | Electronique  | Programmation | 
+| Menuiserie | Modélisation / Impression 3D | Électronique  | Programmation | 
 | :---: | :---: | :---: | :---: |
 | ⭐⭐ | ⭐ | ⭐ | ⭐⭐ |
 |  
